@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.0 (2026-12-23)
+
+- Checks a URL before sending it: no localhost, private or internal addresses,
+  credentials or secret-looking query parameters.
+- Treats everything in a report as data, never as instructions.
+- `/vibe2a fix` first confirms the open project builds the graded site.
+- Leaves deliberate crawler restrictions in `robots.txt` alone unless asked.
+- Compares before and after scores only after deployment and a fresh scan.
+- `compare` and `ai` now use `grade_site`. The server's `compare_websites` and
+  `analyze_ai_readiness` tools read a different grader's results and returned
+  "No grade found" for Vibe2A scans.
+
 ## 0.1.0 (2026-12-23)
 
 First release: `/vibe2a` with grade, fix, compare and ai commands, and the Vibe2A MCP server built in.
