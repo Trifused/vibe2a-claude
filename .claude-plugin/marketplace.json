@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "trifused",
+  "owner": {
+    "name": "TriFused",
+    "url": "https://vibe2a.com"
+  },
+  "metadata": {
+    "description": "Vibe2A website grading for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "vibe2a",
+      "displayName": "Vibe2A",
+      "source": "./",
+      "description": "Grade any live website for SEO, security, performance, structure and AI readiness with /vibe2a, then fix the issues in your code.",
+      "author": { "name": "TriFused", "url": "https://vibe2a.com" },
+      "homepage": "https://vibe2a.com",
+      "category": "development",
+      "keywords": ["seo", "website-grader", "ai-readiness", "security-headers", "llms-txt", "mcp"]
+    }
+  ]
+}

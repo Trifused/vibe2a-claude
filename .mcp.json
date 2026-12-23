@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vibe2a": {
+      "type": "http",
+      "url": "https://vibe2a.com/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "vibe2a",
+  "displayName": "Vibe2A",
+  "version": "0.1.0",
+  "description": "Grade any live website for SEO, security, performance, structure and AI readiness with /vibe2a, then fix the issues in your code.",
+  "author": {
+    "name": "TriFused",
+    "url": "https://vibe2a.com"
+  },
+  "homepage": "https://vibe2a.com",
+  "repository": "https://github.com/Trifused/vibe2a-claude",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "website-grader",
+    "ai-readiness",
+    "security-headers",
+    "llms-txt",
+    "mcp",
+    "geo",
+    "aeo"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://vibe2a.com/privacy"
+}
