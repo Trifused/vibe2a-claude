@@ -33,10 +33,11 @@ Use only these two for scores. The server also lists `compare_websites`,
 grader (TriFused, six categories), so they can't see `grade_site` results and
 would mix two scoring systems. Don't use them in this skill.
 
-If the MCP server is unavailable, run the CLI instead (Node 18+):
+If the MCP server is unavailable, run the CLI instead (Node 18+). Pass the
+checked public URL as one quoted argument:
 
 ```bash
-npx -y vibe2a grade <url> --json
+npx -y vibe2a@0.1.1 grade "<url>" --json
 ```
 
 The free tier needs no API key and allows a few scans every 10 minutes. If a

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 (2026-12-23)
+
+- The CLI fallback pins `vibe2a@0.1.1` and passes the URL as one quoted argument
+  (from the Codex port).
+
 ## 0.2.0 (2026-12-23)
 
 - Checks a URL before sending it: no localhost, private or internal addresses,
