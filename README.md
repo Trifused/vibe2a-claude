@@ -63,11 +63,22 @@ claim, a security audit, a speed test or legal advice.
 - **CLI and CI:** `npx vibe2a grade example.com --fail-under 80`
 - **Any MCP client** (Claude Desktop, Cursor and others): `https://vibe2a.com/api/mcp`
 
-## Privacy
+## Privacy and data
 
-The plugin sends only the URL you ask to grade to vibe2a.com. Vibe2A fetches
-that public page the way a search engine would. Your code stays on your
-machine: fixes are made locally by Claude Code. Only public URLs can be graded.
+- **What's sent:** only the website URL you ask to grade goes to vibe2a.com.
+  Vibe2A fetches that public page the way a search engine would. Your code stays
+  on your machine: fixes are made locally by Claude Code.
+- **Where it goes:** the Vibe2A MCP server at `https://vibe2a.com/api/mcp`. If
+  that server is unavailable, the skill falls back to the Vibe2A CLI
+  (`npx -y vibe2a`), which downloads the `vibe2a` package from npm and calls the
+  same Vibe2A API at `https://vibe2a.com/api/v1/grade`.
+- **Personal data:** grading sends no personal data. The MCP server also has a
+  `book_consultation` tool that sends a name, email address and message to
+  TriFused, but only when you ask to book a consultation. The plugin's
+  commands never use it.
+- **Retention:** scan results (the URL, scores and findings) are saved so the
+  report link keeps working. Consultation requests are kept for follow-up.
+- Only public URLs can be graded. Full policy: https://vibe2a.com/privacy
 
 ## License
 
