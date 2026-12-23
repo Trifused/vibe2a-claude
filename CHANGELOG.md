@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2 (2026-12-23)
+
+- Lists top fixes in the report's `fixFirst` order, with each fix's exact
+  Vibe2A points and effort, and the projected score and grade. `fix` works
+  through issues in that order. Reports without `fixFirst` work as before.
+
 ## 0.2.1 (2026-12-23)
 
 - The CLI fallback pins `vibe2a@0.1.1` and passes the URL as one quoted argument

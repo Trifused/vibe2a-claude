@@ -87,8 +87,12 @@ Call `grade_site` and report:
 1. **Grade and score**, for example `B (84/100)`, and the report link.
 2. **Category scores** in a short table: SEO, Security, AI readiness,
    Structure, Performance.
-3. **Top fixes**: the 3 to 5 highest-priority issues, one line each, saying
-   what's wrong and why it matters.
+3. **Top fixes**: if the report has `fixFirst`, list those issues in that
+   order with each one's `pointsRecoverable` and `effort`, then the projected
+   score and grade (for example "Fix these 3: about +9, D to C"). Otherwise list
+   the 3 to 5 highest-priority issues. One line each, saying what's wrong and
+   why it matters. The points are the Vibe2A score under its public rules, not
+   a search ranking prediction; don't describe them as SEO or ranking gains.
 4. Offer next steps: `/vibe2a fix` if this project is the site's code, or
    `get_issue_fix` for details.
 
@@ -103,8 +107,10 @@ Keep it short. Don't paste the raw JSON.
    the user named a site that isn't theirs, grade and report only, and ask the
    user to confirm before changing any file.
 2. Grade the site as above, and note the score as the **before** score.
-3. For each high-priority issue, call `get_issue_fix` and find where it belongs
-   in this project: the `<head>` template or layout for titles, descriptions,
+3. Work through issues in `fixFirst` order when the report has it (most
+   points for the least effort), then the rest by priority. For each, call
+   `get_issue_fix` and find where it belongs in this project:
+   the `<head>` template or layout for titles, descriptions,
    canonical links and JSON-LD; server, framework or hosting config for security
    headers (for example `next.config.*`, `vercel.json`, `netlify.toml`,
    `_headers`, nginx or Express middleware); the public or static folder for
